@@ -1,0 +1,13 @@
+{
+    "python.defaultInterpreterPath": "C:/Users/radros/Downloads/projetsecurite/HybrideAnalysisWeb/venv/Scripts/python.exe",
+    "python.analysis.extraPaths": [
+        "C:/Users/radros/Downloads/projetsecurite/HybrideAnalysisWeb/venv/Lib/site-packages",
+        "${workspaceFolder}",
+        "${workspaceFolder}/vt_analyzer"
+    ],
+    "python.analysis.diagnosticMode": "workspace",
+    "python.languageServer": "Pylance",
+    "python.terminal.activateEnvironment": true,
+    "python.analysis.autoImportCompletions": true,
+    "python.analysis.indexing": true
+}
